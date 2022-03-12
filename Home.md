@@ -7,7 +7,7 @@
 ***
 
 ## Tópicos:
-* [Documentação](https://github.com/MateusBonacinaZ/HappyFlowers/wiki/Documenta%C3%A7%C3%A3o)
+* [Documentação](https://github.com/MateusBonacinaZ/grade-horaria-ag/wiki/Documenta%C3%A7%C3%A3o)
 
 * [Participantes](https://github.com/MateusBonacinaZ/HappyFlowers/wiki/Participantes)
 
