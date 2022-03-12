@@ -11,4 +11,4 @@
 
 * [Participantes](https://github.com/MateusBonacinaZ/HappyFlowers/wiki/Participantes)
 
-* [Arquivos](https://github.com/MateusBonacinaZ/HappyFlowers/wiki/Arquivos)
+* [Arquivos](https://github.com/MateusBonacinaZ/grade-horaria-ag/wiki/Arquivos)
