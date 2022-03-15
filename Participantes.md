@@ -22,7 +22,7 @@ Contamos com uma equipe de 7 integrantes para a realização do projeto:
 ![](https://i.ibb.co/dJjTgHj/Luciana-de-Barros.jpg)
 ### Dados pessoais:
 **Nome:** Luciana de Barros Martessi Almeida<br>
-**Idade:** 45<br>
+**Idade:** 45 anos<br>
 **Cidade:** Pompeia<br>
 **Estado:** São Paulo<br>
 **País:** Brasil<br>
@@ -109,7 +109,7 @@ Contamos com uma equipe de 7 integrantes para a realização do projeto:
 ![](https://i.ibb.co/2NJfwjs/Vitor-hugo.jpg)
 ### Dados pessoais:
 **Nome:** Vitor Hugo Bozo de carvalho<br>
-**Idade:** <br>
+**Idade:** 22 anos<br>
 **Cidade:** Tupã<br>
 **Estado:** São Paulo<br>
 **País:** Brasil<br>
