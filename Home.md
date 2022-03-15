@@ -1,8 +1,6 @@
-# Bem vindo à wiki do NOME!
+# Bem vindo à wiki do Smart Time!
 
-**Visão do produto:** 
-<br><br><br>
-**Objetivos do projeto:**
+Todos os semestres os coordenadores de curso têm a árdua tarefa de organizar a grade horária do curso com os horários disponíveis dos professores, uma tarefa trabalhosa que exige tempo. O Smart Time tem como objetivo otimizar essa organização entre os horários com o uso de Inteligência Artificial.
 
 ***
 
