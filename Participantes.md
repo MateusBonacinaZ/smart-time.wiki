@@ -116,4 +116,4 @@ Contamos com uma equipe de 7 integrantes para a realização do projeto:
 
 ***
 
-Clique [aqui](https://github.com/MateusBonacinaZ/HappyFlowers/wiki) para voltar para a Home da Wiki.
+Clique [aqui](https://github.com/MateusBonacinaZ/grade-horaria-ag/wiki) para voltar para a Home da Wiki.
