@@ -7,4 +7,4 @@ Todos os semestres os coordenadores de curso têm a árdua tarefa de organizar a
 ## Tópicos:
 * [Documentação](https://github.com/MateusBonacinaZ/grade-horaria-ag/wiki/Documenta%C3%A7%C3%A3o)
 
-* [Participantes](https://github.com/MateusBonacinaZ/grade-horaria-ag/wiki/Participantes)
+* [Participantes](https://github.com/MateusBonacinaZ/smart-time/wiki/Participantes)
