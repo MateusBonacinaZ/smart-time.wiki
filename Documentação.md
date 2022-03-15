@@ -2,7 +2,10 @@
 
 Documentos utilizados ao decorrer do projeto:
 
+1. [Escopo e arquitetura da solução](https://drive.google.com/file/d/1-UMAymj1snBuP-kGEXkGGgCstQliddND/view?usp=sharing)
+2. [Cronograma](https://drive.google.com/file/d/1zkXn5BNz6SHKTbtEPsDwKBtLgQQ-lhR-/view?usp=sharing)
+3. [Mapa de tecnologias do projeto](https://drive.google.com/file/d/1rLHyPQDUrHYdkjjwHIxaC_R1oWZh5YmG/view?usp=sharing)
 
 ***
 
-Clique [aqui](https://github.com/MateusBonacinaZ/grade-horaria-ag/wiki) para voltar para a home da Wiki.
+Clique [aqui](https://github.com/MateusBonacinaZ/grade-horaria-ag/wiki) para voltar para a home da wiki.
