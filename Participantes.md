@@ -61,12 +61,12 @@ Contamos com uma equipe de 7 integrantes para a realização do projeto:
 **Cidade:** Pompéia<br>
 **Estado:** São Paulo<br>
 **País:** Brasil<br>
-**Linkedin:**
+**Linkedin:** [Natália Baptista](https://www.linkedin.com/in/nataliamendesbaptista/)
 ### Formação acadêmica:
 * Ensino Médio - Completo;
 * Big Data no Agronegócio - Cursando.
 ### Línguas estrangeiras:
-* Inglês - Básico.
+* Inglês - Intermediário.
 ### Competências:
 * Python - Intermediário
 <br><br><br><br><br>
